@@ -1,7 +1,7 @@
 # OCR
 ## Optical Character Recognition
 - 필기 또는 인쇄된 이미지에서 문자를 획득하여 기계가 읽기 가능한 텍스트로 변환하는게 목적.
-- 서체에 따라 획득률이 다르므로 어느 서체에서 가장 확률이 높은지 알아볼것.
+
 ## [이미지 요구사항](https://docs.microsoft.com/ko-kr/azure/cognitive-services/Computer-vision/concept-recognizing-text#ocr-optical-character-recognition-api)
 ### OCR API 작동 이미지 기준
 
@@ -14,6 +14,8 @@
 
 - 텍스트가 많을수록 오류발생률 증가.
 - 이미지의 타입에 따라 오류발생률 다름. (이부분은 실험을 통해 알아볼것)
+- 서체에 따라 획득률이 다르므로 어느 서체에서 가장 확률이 높은지 알아볼것.
+- 이미지 자체의 크기 (mb)에 따라 다를 수 있음.
 
 ## 참고
 

@@ -11,3 +11,8 @@
 - 입력된 이미지의 크기는 50 * 50 ~ 4200 * 4200 (px) 사이로 제공할것.
 - 90도 기준으로 최대 40도만큼의 회전각도 안으로 제공할것.
 ![OCR image rotate](https://docs.microsoft.com/ko-kr/azure/cognitive-services/Computer-vision/images/vision-overview-ocr.png)
+
+### 주의 사항
+
+- 텍스트가 많을수록 오류발생률 증가.
+- 이미지의 타입에 따라 오류발생률 다름. (이부분은 실험을 통해 알아볼것)

@@ -4,5 +4,5 @@
 [샘플](https://bluebead38.blogspot.com/2017/06/android-studio-opencv-tessseract-ocr.html)
 
 
-https://yunzema.tistory.com/14
+>https://docs.microsoft.com/ko-kr/azure/cognitive-services/Computer-vision/concept-recognizing-text#ocr-optical-character-recognition-api
 >https://github.com/GoogleCloudPlatform/cloud-vision/tree/master/android

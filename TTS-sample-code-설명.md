@@ -94,7 +94,14 @@ public void inputVoice(final TextView txt){
 ```xml
 <uses-permission android:name="android.permission.INTERNET" />
 <uses-permission android:name="android.permission.RECORD_AUDIO"/>
+
+...
+
+<activity
+	android:theme="@android:style/Theme.NoTitleBar.Fullscreen"/>
 ```
 
 > INTERNET 퍼미션 필요.
+>
+> ```android:theme="@android:style/Theme.NoTitleBar.Fullscreen"/>```위쪽에 생기는 타이틀바 제거
 

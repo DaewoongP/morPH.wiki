@@ -1,9 +1,13 @@
 [여러언어 사용법](http://stackoverflow.com/questions/16508796/how-can-i-use-multiple-language-support-on-android-with-tesseract)
 
-
 [샘플](https://bluebead38.blogspot.com/2017/06/android-studio-opencv-tessseract-ocr.html)
 
+[샘플 google OCR](https://github.com/GoogleCloudPlatform/cloud-vision/tree/master/android)
 
->https://docs.microsoft.com/ko-kr/azure/cognitive-services/Computer-vision/concept-recognizing-text#ocr-optical-character-recognition-api
+## [이미지 요구사항](https://docs.microsoft.com/ko-kr/azure/cognitive-services/Computer-vision/concept-recognizing-text#ocr-optical-character-recognition-api)
+### OCR API 작동 이미지 기준
 
->https://github.com/GoogleCloudPlatform/cloud-vision/tree/master/android
+- 이미지를 JPEG, PNG, GIF, BMP 형식 중 하나로 제공할것.
+- 입력된 이미지의 크기는 50 * 50 ~ 4200 * 4200 (px) 사이로 제공할것.
+- 90도 기준으로 최대 40도만큼의 회전각도 안으로 제공할것.
+![OCR image rotate](https://docs.microsoft.com/ko-kr/azure/cognitive-services/Computer-vision/images/vision-overview-ocr.png)

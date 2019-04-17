@@ -2,3 +2,6 @@
 
 
 [샘플](https://bluebead38.blogspot.com/2017/06/android-studio-opencv-tessseract-ocr.html)
+
+
+https://yunzema.tistory.com/14

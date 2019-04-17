@@ -5,4 +5,5 @@
 
 
 >https://docs.microsoft.com/ko-kr/azure/cognitive-services/Computer-vision/concept-recognizing-text#ocr-optical-character-recognition-api
+
 >https://github.com/GoogleCloudPlatform/cloud-vision/tree/master/android

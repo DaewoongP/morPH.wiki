@@ -103,5 +103,6 @@ public void inputVoice(final TextView txt){
 
 > INTERNET 퍼미션 필요.
 >
-> ```android:theme="@android:style/Theme.NoTitleBar.Fullscreen"/>```위쪽에 생기는 타이틀바 제거
+> ```android:theme="@android:style/Theme.NoTitleBar.Fullscreen"/>```
+>>위쪽에 생기는 타이틀바 제거
 

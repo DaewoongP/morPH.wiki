@@ -1,4 +1,4 @@
-[참고](https://parkgibum.tistory.com/9)
+[참고](https://g-y-e-o-m.tistory.com/47)
 
 ```java
 public class MainActivity extends AppCompatActivity {
